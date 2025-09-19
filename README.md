@@ -1,4 +1,4 @@
-﻿# SecureBlog — ICE Task 3 (MongoDB + JWT + HTTPS)
+﻿# SecureBlog — ICE Task 4(MongoDB + JWT + HTTPS)
 
 ## Backend
 - Express over **HTTPS** (self-signed certs in `ssl/`)
