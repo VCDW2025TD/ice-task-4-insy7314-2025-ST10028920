@@ -1,0 +1,12 @@
+﻿# --- secrets / dev certs ---
+.env
+**/.env
+*.pem
+ssl/*.pem
+backend/ssl/*.pem
+
+# --- build + deps ---
+node_modules/
+**/node_modules/
+dist/
+.vite/
